@@ -1,0 +1,25 @@
+{
+  "name": "aseprite-theme-zfull",
+  "displayName": "Aseprite Default Theme (Zfull)",
+  "description": "Default Aseprite Pixel-Art Themes, with Zfull fonts",
+  "version": "1.1",
+  "author": { "name": "David Capello", "email": "david@igarastudio.com", "url": "http://davidcapello.com/" },
+  "contributors": [
+    { "name": "Ilija Melentijevic", "url": "http://ilkke.blogspot.com/" },
+    { "name": "Nicolas Desilets", "url": "https://twitter.com/MapleGecko" },
+    { "name": "Just-Eleven", "url": "https://github.com/J-11"},
+    { "name": "SolidZORO", "url": "https://solidzoro.com/"},
+    { "name": "Cetaceaqua", "url": "https://cetaceaqua.com"}
+  ],
+  "publisher": "aseprite",
+  "license": "CC-BY-4.0",
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      { "id": "zfull", "path": "./light", "variant": "亮色" },
+      { "id": "zfull-dark", "path": "./dark", "variant": "暗色" }
+    ]
+  }
+}

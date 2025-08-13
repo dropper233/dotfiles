@@ -1,0 +1,363 @@
+2025/08/13-04:49:50.299 4 Reusing MANIFEST /home/dropper/.config/microsoft-edge/Default/Local Storage/leveldb/MANIFEST-000001
+2025/08/13-04:49:50.302 4 Recovering log #592
+2025/08/13-04:49:50.303 4 Reusing old log /home/dropper/.config/microsoft-edge/Default/Local Storage/leveldb/000592.log 
+2025/08/12-20:50:54.069 5 Level-0 table #597: started
+2025/08/12-20:50:54.074 5 Level-0 table #597: 37667 bytes OK
+2025/08/12-20:50:54.077 5 Delete type=0 #592
+2025/08/12-20:51:00.886 5 Level-0 table #599: started
+2025/08/12-20:51:00.891 5 Level-0 table #599: 35190 bytes OK
+2025/08/12-20:51:00.896 5 Delete type=0 #596
+2025/08/12-20:51:54.785 5 Level-0 table #601: started
+2025/08/12-20:51:54.789 5 Level-0 table #601: 35724 bytes OK
+2025/08/12-20:51:54.793 5 Delete type=0 #598
+2025/08/12-20:53:03.854 4 Level-0 table #603: started
+2025/08/12-20:53:03.859 4 Level-0 table #603: 36979 bytes OK
+2025/08/12-20:53:03.862 4 Delete type=0 #600
+2025/08/12-20:53:03.863 4 Compacting 4@0 + 1@1 files
+2025/08/12-20:53:03.884 4 Generated table #604@0: 843 keys, 989644 bytes
+2025/08/12-20:53:03.884 4 Compacted 4@0 + 1@1 files => 989644 bytes
+2025/08/12-20:53:03.886 4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-20:53:03.887 4 Delete type=2 #594
+2025/08/12-20:53:03.887 4 Delete type=2 #597
+2025/08/12-20:53:03.887 4 Delete type=2 #599
+2025/08/12-20:53:03.887 4 Delete type=2 #601
+2025/08/12-20:53:03.887 4 Delete type=2 #603
+2025/08/12-20:55:54.785 5 Level-0 table #606: started
+2025/08/12-20:55:54.791 5 Level-0 table #606: 36732 bytes OK
+2025/08/12-20:55:54.794 5 Delete type=0 #602
+2025/08/12-20:57:33.771 5 Level-0 table #608: started
+2025/08/12-20:57:33.776 5 Level-0 table #608: 34308 bytes OK
+2025/08/12-20:57:33.780 5 Delete type=0 #605
+2025/08/12-20:57:53.929 5 Level-0 table #610: started
+2025/08/12-20:57:53.940 5 Level-0 table #610: 227291 bytes OK
+2025/08/12-20:57:53.944 5 Delete type=0 #607
+2025/08/12-20:58:54.786 5 Level-0 table #612: started
+2025/08/12-20:58:54.791 5 Level-0 table #612: 34079 bytes OK
+2025/08/12-20:58:54.795 5 Delete type=0 #609
+2025/08/12-20:58:54.796 5 Compacting 4@0 + 1@1 files
+2025/08/12-20:58:54.819 5 Generated table #613@0: 843 keys, 989180 bytes
+2025/08/12-20:58:54.819 5 Compacted 4@0 + 1@1 files => 989180 bytes
+2025/08/12-20:58:54.821 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-20:58:54.822 5 Delete type=2 #604
+2025/08/12-20:58:54.822 5 Delete type=2 #612
+2025/08/12-20:58:54.822 5 Delete type=2 #606
+2025/08/12-20:58:54.822 5 Delete type=2 #608
+2025/08/12-20:58:54.822 5 Delete type=2 #610
+2025/08/12-21:07:30.884 5 Level-0 table #615: started
+2025/08/12-21:07:30.889 5 Level-0 table #615: 36878 bytes OK
+2025/08/12-21:07:30.893 5 Delete type=0 #611
+2025/08/12-21:11:28.608 5 Level-0 table #617: started
+2025/08/12-21:11:28.613 5 Level-0 table #617: 37682 bytes OK
+2025/08/12-21:11:28.617 5 Delete type=0 #614
+2025/08/12-21:14:06.865 5 Level-0 table #619: started
+2025/08/12-21:14:06.888 5 Level-0 table #619: 35958 bytes OK
+2025/08/12-21:14:06.892 5 Delete type=0 #616
+2025/08/12-21:14:26.064 4 Level-0 table #621: started
+2025/08/12-21:14:26.070 4 Level-0 table #621: 35021 bytes OK
+2025/08/12-21:14:26.074 4 Delete type=0 #618
+2025/08/12-21:14:26.075 4 Compacting 4@0 + 1@1 files
+2025/08/12-21:14:26.097 4 Generated table #622@0: 863 keys, 1012178 bytes
+2025/08/12-21:14:26.097 4 Compacted 4@0 + 1@1 files => 1012178 bytes
+2025/08/12-21:14:26.100 4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-21:14:26.100 4 Delete type=2 #621
+2025/08/12-21:14:26.100 4 Delete type=2 #615
+2025/08/12-21:14:26.100 4 Delete type=2 #617
+2025/08/12-21:14:26.100 4 Delete type=2 #613
+2025/08/12-21:14:26.100 4 Delete type=2 #619
+2025/08/12-21:18:34.142 5 Level-0 table #624: started
+2025/08/12-21:18:34.147 5 Level-0 table #624: 27439 bytes OK
+2025/08/12-21:18:34.151 5 Delete type=0 #620
+2025/08/12-21:18:53.838 4 Level-0 table #626: started
+2025/08/12-21:18:53.844 4 Level-0 table #626: 55877 bytes OK
+2025/08/12-21:18:53.848 4 Delete type=0 #623
+2025/08/12-21:19:54.785 4 Level-0 table #628: started
+2025/08/12-21:19:54.791 4 Level-0 table #628: 34428 bytes OK
+2025/08/12-21:19:54.794 4 Delete type=0 #625
+2025/08/12-21:21:15.768 5 Level-0 table #630: started
+2025/08/12-21:21:15.773 5 Level-0 table #630: 34513 bytes OK
+2025/08/12-21:21:15.777 5 Delete type=0 #627
+2025/08/12-21:21:15.778 5 Compacting 4@0 + 1@1 files
+2025/08/12-21:21:15.796 5 Generated table #631@0: 879 keys, 1015983 bytes
+2025/08/12-21:21:15.796 5 Compacted 4@0 + 1@1 files => 1015983 bytes
+2025/08/12-21:21:15.799 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-21:21:15.800 5 Delete type=2 #626
+2025/08/12-21:21:15.800 5 Delete type=2 #630
+2025/08/12-21:21:15.800 5 Delete type=2 #628
+2025/08/12-21:21:15.800 5 Delete type=2 #624
+2025/08/12-21:21:15.800 5 Delete type=2 #622
+2025/08/12-21:22:59.378 5 Level-0 table #633: started
+2025/08/12-21:22:59.384 5 Level-0 table #633: 54519 bytes OK
+2025/08/12-21:22:59.389 5 Delete type=0 #629
+2025/08/12-21:23:13.953 4 Level-0 table #635: started
+2025/08/12-21:23:13.959 4 Level-0 table #635: 35176 bytes OK
+2025/08/12-21:23:13.963 4 Delete type=0 #632
+2025/08/12-21:23:45.163 5 Level-0 table #637: started
+2025/08/12-21:23:45.168 5 Level-0 table #637: 20766 bytes OK
+2025/08/12-21:23:45.172 5 Delete type=0 #634
+2025/08/12-21:23:54.785 4 Level-0 table #639: started
+2025/08/12-21:23:54.807 4 Level-0 table #639: 35871 bytes OK
+2025/08/12-21:23:54.811 4 Delete type=0 #636
+2025/08/12-21:23:54.811 4 Compacting 4@0 + 1@1 files
+2025/08/12-21:23:54.829 4 Generated table #640@0: 884 keys, 1016727 bytes
+2025/08/12-21:23:54.829 4 Compacted 4@0 + 1@1 files => 1016727 bytes
+2025/08/12-21:23:54.831 4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-21:23:54.832 4 Delete type=2 #637
+2025/08/12-21:23:54.832 4 Delete type=2 #631
+2025/08/12-21:23:54.832 4 Delete type=2 #633
+2025/08/12-21:23:54.832 4 Delete type=2 #635
+2025/08/12-21:23:54.832 4 Delete type=2 #639
+2025/08/12-21:44:54.398 5 Level-0 table #642: started
+2025/08/12-21:44:54.404 5 Level-0 table #642: 48673 bytes OK
+2025/08/12-21:44:54.408 5 Delete type=0 #638
+2025/08/12-21:46:47.612 4 Level-0 table #644: started
+2025/08/12-21:46:47.633 4 Level-0 table #644: 36196 bytes OK
+2025/08/12-21:46:47.637 4 Delete type=0 #641
+2025/08/12-21:49:53.914 5 Level-0 table #646: started
+2025/08/12-21:49:53.919 5 Level-0 table #646: 36112 bytes OK
+2025/08/12-21:49:53.923 5 Delete type=0 #643
+2025/08/12-21:50:25.464 5 Level-0 table #648: started
+2025/08/12-21:50:25.468 5 Level-0 table #648: 19935 bytes OK
+2025/08/12-21:50:25.471 5 Delete type=0 #645
+2025/08/12-21:50:25.471 5 Compacting 4@0 + 1@1 files
+2025/08/12-21:50:25.483 5 Generated table #649@0: 896 keys, 1022995 bytes
+2025/08/12-21:50:25.483 5 Compacted 4@0 + 1@1 files => 1022995 bytes
+2025/08/12-21:50:25.486 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-21:50:25.486 5 Delete type=2 #644
+2025/08/12-21:50:25.486 5 Delete type=2 #642
+2025/08/12-21:50:25.486 5 Delete type=2 #648
+2025/08/12-21:50:25.486 5 Delete type=2 #646
+2025/08/12-21:50:25.486 5 Delete type=2 #640
+2025/08/12-21:50:35.645 5 Level-0 table #651: started
+2025/08/12-21:50:35.650 5 Level-0 table #651: 34693 bytes OK
+2025/08/12-21:50:35.654 5 Delete type=0 #647
+2025/08/12-21:56:07.806 5 Level-0 table #653: started
+2025/08/12-21:56:07.810 5 Level-0 table #653: 36404 bytes OK
+2025/08/12-21:56:07.814 5 Delete type=0 #650
+2025/08/12-22:02:54.785 4 Level-0 table #655: started
+2025/08/12-22:02:54.807 4 Level-0 table #655: 36933 bytes OK
+2025/08/12-22:02:54.811 4 Delete type=0 #652
+2025/08/12-22:05:54.785 5 Level-0 table #657: started
+2025/08/12-22:05:54.790 5 Level-0 table #657: 34911 bytes OK
+2025/08/12-22:05:54.793 5 Delete type=0 #654
+2025/08/12-22:05:54.793 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:05:54.805 5 Generated table #658@0: 896 keys, 1021996 bytes
+2025/08/12-22:05:54.805 5 Compacted 4@0 + 1@1 files => 1021996 bytes
+2025/08/12-22:05:54.808 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:05:54.809 5 Delete type=2 #653
+2025/08/12-22:05:54.809 5 Delete type=2 #649
+2025/08/12-22:05:54.809 5 Delete type=2 #655
+2025/08/12-22:05:54.809 5 Delete type=2 #657
+2025/08/12-22:05:54.809 5 Delete type=2 #651
+2025/08/12-22:11:33.567 5 Level-0 table #660: started
+2025/08/12-22:11:33.571 5 Level-0 table #660: 37146 bytes OK
+2025/08/12-22:11:33.575 5 Delete type=0 #656
+2025/08/12-22:12:18.211 4 Level-0 table #662: started
+2025/08/12-22:12:18.215 4 Level-0 table #662: 35362 bytes OK
+2025/08/12-22:12:18.218 4 Delete type=0 #659
+2025/08/12-22:12:37.049 5 Level-0 table #664: started
+2025/08/12-22:12:37.054 5 Level-0 table #664: 36047 bytes OK
+2025/08/12-22:12:37.059 5 Delete type=0 #661
+2025/08/12-22:12:44.513 5 Level-0 table #666: started
+2025/08/12-22:12:44.518 5 Level-0 table #666: 35084 bytes OK
+2025/08/12-22:12:44.521 5 Delete type=0 #663
+2025/08/12-22:12:44.522 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:12:44.543 5 Generated table #667@0: 896 keys, 1022917 bytes
+2025/08/12-22:12:44.543 5 Compacted 4@0 + 1@1 files => 1022917 bytes
+2025/08/12-22:12:44.546 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:12:44.546 5 Delete type=2 #658
+2025/08/12-22:12:44.546 5 Delete type=2 #666
+2025/08/12-22:12:44.546 5 Delete type=2 #660
+2025/08/12-22:12:44.546 5 Delete type=2 #662
+2025/08/12-22:12:44.546 5 Delete type=2 #664
+2025/08/12-22:12:54.785 5 Level-0 table #669: started
+2025/08/12-22:12:54.791 5 Level-0 table #669: 36030 bytes OK
+2025/08/12-22:12:54.795 5 Delete type=0 #665
+2025/08/12-22:13:35.778 5 Level-0 table #671: started
+2025/08/12-22:13:35.797 5 Level-0 table #671: 34750 bytes OK
+2025/08/12-22:13:35.801 5 Delete type=0 #668
+2025/08/12-22:14:30.171 5 Level-0 table #673: started
+2025/08/12-22:14:30.175 5 Level-0 table #673: 34731 bytes OK
+2025/08/12-22:14:30.179 5 Delete type=0 #670
+2025/08/12-22:14:35.865 5 Level-0 table #675: started
+2025/08/12-22:14:35.886 5 Level-0 table #675: 35227 bytes OK
+2025/08/12-22:14:35.890 5 Delete type=0 #672
+2025/08/12-22:14:35.891 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:14:35.913 5 Generated table #676@0: 896 keys, 1022372 bytes
+2025/08/12-22:14:35.913 5 Compacted 4@0 + 1@1 files => 1022372 bytes
+2025/08/12-22:14:35.915 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:14:35.916 5 Delete type=2 #671
+2025/08/12-22:14:35.916 5 Delete type=2 #675
+2025/08/12-22:14:35.916 5 Delete type=2 #667
+2025/08/12-22:14:35.916 5 Delete type=2 #673
+2025/08/12-22:14:35.916 5 Delete type=2 #669
+2025/08/12-22:15:33.350 5 Level-0 table #678: started
+2025/08/12-22:15:33.354 5 Level-0 table #678: 36229 bytes OK
+2025/08/12-22:15:33.358 5 Delete type=0 #674
+2025/08/12-22:15:40.909 5 Level-0 table #680: started
+2025/08/12-22:15:40.930 5 Level-0 table #680: 35781 bytes OK
+2025/08/12-22:15:40.933 5 Delete type=0 #677
+2025/08/12-22:15:47.799 5 Level-0 table #682: started
+2025/08/12-22:15:47.805 5 Level-0 table #682: 34605 bytes OK
+2025/08/12-22:15:47.809 5 Delete type=0 #679
+2025/08/12-22:19:31.397 5 Level-0 table #684: started
+2025/08/12-22:19:31.403 5 Level-0 table #684: 37269 bytes OK
+2025/08/12-22:19:31.407 5 Delete type=0 #681
+2025/08/12-22:19:31.408 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:19:31.429 5 Generated table #685@0: 896 keys, 1022542 bytes
+2025/08/12-22:19:31.429 5 Compacted 4@0 + 1@1 files => 1022542 bytes
+2025/08/12-22:19:31.432 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:19:31.433 5 Delete type=2 #678
+2025/08/12-22:19:31.433 5 Delete type=2 #680
+2025/08/12-22:19:31.433 5 Delete type=2 #676
+2025/08/12-22:19:31.433 5 Delete type=2 #684
+2025/08/12-22:19:31.433 5 Delete type=2 #682
+2025/08/12-22:19:54.785 5 Level-0 table #687: started
+2025/08/12-22:19:54.807 5 Level-0 table #687: 35138 bytes OK
+2025/08/12-22:19:54.811 5 Delete type=0 #683
+2025/08/12-22:20:12.278 5 Level-0 table #689: started
+2025/08/12-22:20:12.284 5 Level-0 table #689: 35357 bytes OK
+2025/08/12-22:20:12.291 5 Delete type=0 #686
+2025/08/12-22:20:51.870 5 Level-0 table #691: started
+2025/08/12-22:20:51.875 5 Level-0 table #691: 37006 bytes OK
+2025/08/12-22:20:51.879 5 Delete type=0 #688
+2025/08/12-22:20:58.050 5 Level-0 table #693: started
+2025/08/12-22:20:58.055 5 Level-0 table #693: 19130 bytes OK
+2025/08/12-22:20:58.059 5 Delete type=0 #690
+2025/08/12-22:20:58.059 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:20:58.083 5 Generated table #694@0: 901 keys, 1024218 bytes
+2025/08/12-22:20:58.083 5 Compacted 4@0 + 1@1 files => 1024218 bytes
+2025/08/12-22:20:58.085 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:20:58.086 5 Delete type=2 #689
+2025/08/12-22:20:58.086 5 Delete type=2 #685
+2025/08/12-22:20:58.086 5 Delete type=2 #691
+2025/08/12-22:20:58.086 5 Delete type=2 #693
+2025/08/12-22:20:58.086 5 Delete type=2 #687
+2025/08/12-22:21:04.780 5 Level-0 table #696: started
+2025/08/12-22:21:04.802 5 Level-0 table #696: 35240 bytes OK
+2025/08/12-22:21:04.806 5 Delete type=0 #692
+2025/08/12-22:22:12.293 5 Level-0 table #698: started
+2025/08/12-22:22:12.299 5 Level-0 table #698: 35773 bytes OK
+2025/08/12-22:22:12.302 5 Delete type=0 #695
+2025/08/12-22:22:54.069 5 Level-0 table #700: started
+2025/08/12-22:22:54.075 5 Level-0 table #700: 35983 bytes OK
+2025/08/12-22:22:54.078 5 Delete type=0 #697
+2025/08/12-22:25:35.995 5 Level-0 table #702: started
+2025/08/12-22:25:36.016 5 Level-0 table #702: 35923 bytes OK
+2025/08/12-22:25:36.020 5 Delete type=0 #699
+2025/08/12-22:25:36.020 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:25:36.037 5 Generated table #703@0: 901 keys, 1023597 bytes
+2025/08/12-22:25:36.037 5 Compacted 4@0 + 1@1 files => 1023597 bytes
+2025/08/12-22:25:36.039 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:25:36.040 5 Delete type=2 #698
+2025/08/12-22:25:36.040 5 Delete type=2 #696
+2025/08/12-22:25:36.040 5 Delete type=2 #694
+2025/08/12-22:25:36.040 5 Delete type=2 #702
+2025/08/12-22:25:36.040 5 Delete type=2 #700
+2025/08/12-22:29:54.785 5 Level-0 table #705: started
+2025/08/12-22:29:54.790 5 Level-0 table #705: 35244 bytes OK
+2025/08/12-22:29:54.794 5 Delete type=0 #701
+2025/08/12-22:30:11.296 5 Level-0 table #707: started
+2025/08/12-22:30:11.302 5 Level-0 table #707: 35261 bytes OK
+2025/08/12-22:30:11.306 5 Delete type=0 #704
+2025/08/12-22:31:54.070 5 Level-0 table #709: started
+2025/08/12-22:31:54.075 5 Level-0 table #709: 35482 bytes OK
+2025/08/12-22:31:54.079 5 Delete type=0 #706
+2025/08/12-22:32:06.552 5 Level-0 table #711: started
+2025/08/12-22:32:06.557 5 Level-0 table #711: 35283 bytes OK
+2025/08/12-22:32:06.562 5 Delete type=0 #708
+2025/08/12-22:32:06.563 5 Compacting 4@0 + 1@1 files
+2025/08/12-22:32:06.584 5 Generated table #712@0: 901 keys, 1024203 bytes
+2025/08/12-22:32:06.584 5 Compacted 4@0 + 1@1 files => 1024203 bytes
+2025/08/12-22:32:06.587 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-22:32:06.587 5 Delete type=2 #709
+2025/08/12-22:32:06.587 5 Delete type=2 #707
+2025/08/12-22:32:06.587 5 Delete type=2 #703
+2025/08/12-22:32:06.587 5 Delete type=2 #705
+2025/08/12-22:32:06.587 5 Delete type=2 #711
+2025/08/12-22:33:37.982 5 Level-0 table #714: started
+2025/08/12-22:33:38.004 5 Level-0 table #714: 36013 bytes OK
+2025/08/12-22:33:38.009 5 Delete type=0 #710
+2025/08/12-22:35:11.440 5 Level-0 table #716: started
+2025/08/12-22:35:11.444 5 Level-0 table #716: 34772 bytes OK
+2025/08/12-22:35:11.447 5 Delete type=0 #713
+2025/08/13-20:07:24.673 5 Level-0 table #718: started
+2025/08/13-20:07:24.695 5 Level-0 table #718: 35363 bytes OK
+2025/08/13-20:07:24.699 5 Delete type=0 #715
+2025/08/13-20:08:23.957 5 Level-0 table #720: started
+2025/08/13-20:08:23.963 5 Level-0 table #720: 36060 bytes OK
+2025/08/13-20:08:23.967 5 Delete type=0 #717
+2025/08/13-20:08:23.967 5 Compacting 4@0 + 1@1 files
+2025/08/13-20:08:23.985 5 Generated table #721@0: 901 keys, 1024268 bytes
+2025/08/13-20:08:23.985 5 Compacted 4@0 + 1@1 files => 1024268 bytes
+2025/08/13-20:08:23.988 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/13-20:08:23.988 5 Delete type=2 #714
+2025/08/13-20:08:23.989 5 Delete type=2 #712
+2025/08/13-20:08:23.989 5 Delete type=2 #720
+2025/08/13-20:08:23.989 5 Delete type=2 #716
+2025/08/13-20:08:23.989 5 Delete type=2 #718
+2025/08/13-20:09:11.181 5 Level-0 table #723: started
+2025/08/13-20:09:11.203 5 Level-0 table #723: 35328 bytes OK
+2025/08/13-20:09:11.208 5 Delete type=0 #719
+2025/08/13-20:11:23.957 5 Level-0 table #725: started
+2025/08/13-20:11:23.978 5 Level-0 table #725: 36524 bytes OK
+2025/08/13-20:11:23.982 5 Delete type=0 #722
+2025/08/13-20:13:23.957 5 Level-0 table #727: started
+2025/08/13-20:13:23.962 5 Level-0 table #727: 35204 bytes OK
+2025/08/13-20:13:23.966 5 Delete type=0 #724
+2025/08/13-20:13:57.743 5 Level-0 table #729: started
+2025/08/13-20:13:57.765 5 Level-0 table #729: 35909 bytes OK
+2025/08/13-20:13:57.768 5 Delete type=0 #726
+2025/08/13-20:13:57.769 5 Compacting 4@0 + 1@1 files
+2025/08/13-20:13:57.790 5 Generated table #730@0: 901 keys, 1024317 bytes
+2025/08/13-20:13:57.790 5 Compacted 4@0 + 1@1 files => 1024317 bytes
+2025/08/13-20:13:57.793 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/13-20:13:57.793 5 Delete type=2 #725
+2025/08/13-20:13:57.793 5 Delete type=2 #723
+2025/08/13-20:13:57.793 5 Delete type=2 #721
+2025/08/13-20:13:57.793 5 Delete type=2 #729
+2025/08/13-20:13:57.793 5 Delete type=2 #727
+2025/08/13-20:14:24.672 5 Level-0 table #732: started
+2025/08/13-20:14:24.678 5 Level-0 table #732: 34722 bytes OK
+2025/08/13-20:14:24.681 5 Delete type=0 #728
+2025/08/13-20:22:24.672 4 Level-0 table #734: started
+2025/08/13-20:22:24.694 4 Level-0 table #734: 36106 bytes OK
+2025/08/13-20:22:24.698 4 Delete type=0 #731
+2025/08/13-20:27:24.672 5 Level-0 table #736: started
+2025/08/13-20:27:24.677 5 Level-0 table #736: 34944 bytes OK
+2025/08/13-20:27:24.681 5 Delete type=0 #733
+2025/08/13-20:42:25.506 4 Level-0 table #738: started
+2025/08/13-20:42:25.511 4 Level-0 table #738: 27332 bytes OK
+2025/08/13-20:42:25.515 4 Delete type=0 #735
+2025/08/13-20:42:25.516 4 Compacting 4@0 + 1@1 files
+2025/08/13-20:42:25.538 4 Generated table #739@0: 903 keys, 1023829 bytes
+2025/08/13-20:42:25.538 4 Compacted 4@0 + 1@1 files => 1023829 bytes
+2025/08/13-20:42:25.542 4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/13-20:42:25.542 4 Delete type=2 #738
+2025/08/13-20:42:25.542 4 Delete type=2 #736
+2025/08/13-20:42:25.542 4 Delete type=2 #734
+2025/08/13-20:42:25.542 4 Delete type=2 #730
+2025/08/13-20:42:25.542 4 Delete type=2 #732
+2025/08/13-20:56:06.653 4 Level-0 table #741: started
+2025/08/13-20:56:06.657 4 Level-0 table #741: 31482 bytes OK
+2025/08/13-20:56:06.661 4 Delete type=0 #737
+2025/08/13-20:56:20.492 4 Level-0 table #743: started
+2025/08/13-20:56:20.497 4 Level-0 table #743: 30057 bytes OK
+2025/08/13-20:56:20.500 4 Delete type=0 #740
+2025/08/13-21:01:26.720 5 Level-0 table #745: started
+2025/08/13-21:01:26.725 5 Level-0 table #745: 15816 bytes OK
+2025/08/13-21:01:26.729 5 Delete type=0 #742
+2025/08/13-21:01:32.032 5 Level-0 table #747: started
+2025/08/13-21:01:32.037 5 Level-0 table #747: 16794 bytes OK
+2025/08/13-21:01:32.041 5 Delete type=0 #744
+2025/08/13-21:01:32.041 5 Compacting 4@0 + 1@1 files
+2025/08/13-21:01:32.061 5 Generated table #748@0: 910 keys, 1032713 bytes
+2025/08/13-21:01:32.061 5 Compacted 4@0 + 1@1 files => 1032713 bytes
+2025/08/13-21:01:32.063 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/13-21:01:32.064 5 Delete type=2 #745
+2025/08/13-21:01:32.064 5 Delete type=2 #741
+2025/08/13-21:01:32.064 5 Delete type=2 #747
+2025/08/13-21:01:32.064 5 Delete type=2 #743
+2025/08/13-21:01:32.064 5 Delete type=2 #739
+2025/08/13-21:10:25.507 4 Level-0 table #750: started
+2025/08/13-21:10:25.512 4 Level-0 table #750: 18945 bytes OK
+2025/08/13-21:10:25.515 4 Delete type=0 #746

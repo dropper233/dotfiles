@@ -1,0 +1,21 @@
+2025/08/13-21:13:09.527 4 Reusing MANIFEST /home/dropper/.config/microsoft-edge/Default/Session Storage/MANIFEST-000001
+2025/08/13-21:13:09.528 4 Recovering log #386
+2025/08/13-21:13:09.528 4 Reusing old log /home/dropper/.config/microsoft-edge/Default/Session Storage/000386.log 
+2025/08/13-21:13:32.013 4 Level-0 table #390: started
+2025/08/13-21:13:32.024 4 Level-0 table #390: 343323 bytes OK
+2025/08/13-21:13:32.027 4 Delete type=0 #386
+2025/08/13-21:13:32.028 4 Compacting 4@0 + 1@1 files
+2025/08/13-21:13:32.048 4 Generated table #391@0: 2767 keys, 405101 bytes
+2025/08/13-21:13:32.048 4 Compacted 4@0 + 1@1 files => 405101 bytes
+2025/08/13-21:13:32.051 4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/13-21:13:32.051 4 Delete type=2 #387
+2025/08/13-21:13:32.051 4 Delete type=2 #381
+2025/08/13-21:13:32.051 4 Delete type=2 #383
+2025/08/13-21:13:32.051 4 Delete type=2 #385
+2025/08/13-21:13:32.051 4 Delete type=2 #390
+2025/08/13-21:16:54.682 5 Level-0 table #393: started
+2025/08/13-21:16:54.694 5 Level-0 table #393: 397999 bytes OK
+2025/08/13-21:16:54.697 5 Delete type=0 #389
+2025/08/13-21:17:54.661 5 Level-0 table #395: started
+2025/08/13-21:17:54.670 5 Level-0 table #395: 156617 bytes OK
+2025/08/13-21:17:54.674 5 Delete type=0 #392

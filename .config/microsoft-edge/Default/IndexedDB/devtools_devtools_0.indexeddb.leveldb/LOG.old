@@ -1,0 +1,7 @@
+2025/05/11-08:28:13.403 4dd Reusing MANIFEST /home/dropper/.config/microsoft-edge/Default/IndexedDB/devtools_devtools_0.indexeddb.leveldb/MANIFEST-000001
+2025/05/11-08:28:13.403 4dd Recovering log #3
+2025/05/11-08:28:13.403 4dd Reusing old log /home/dropper/.config/microsoft-edge/Default/IndexedDB/devtools_devtools_0.indexeddb.leveldb/000003.log 
+2025/05/11-08:28:17.091 4de Level-0 table #5: started
+2025/05/11-08:28:17.094 4de Level-0 table #5: 1042 bytes OK
+2025/05/11-08:28:17.097 4de Delete type=0 #3
+2025/05/11-08:28:17.097 4de Manual compaction at level-0 from (begin) .. (end); will stop at (end)

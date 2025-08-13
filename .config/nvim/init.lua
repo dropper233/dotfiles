@@ -1,0 +1,5 @@
+require("base")
+require("keys")
+require("lazynvim-init")
+require("colorscheme")
+require("lsp")

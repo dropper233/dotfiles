@@ -1,0 +1,9 @@
+2025/08/13-21:13:09.448 4 Reusing MANIFEST /home/dropper/.config/microsoft-edge/Default/Local Storage/leveldb/MANIFEST-000001
+2025/08/13-21:13:09.454 4 Recovering log #749
+2025/08/13-21:13:09.454 4 Reusing old log /home/dropper/.config/microsoft-edge/Default/Local Storage/leveldb/000749.log 
+2025/08/13-21:14:26.545 5 Level-0 table #753: started
+2025/08/13-21:14:26.568 5 Level-0 table #753: 47147 bytes OK
+2025/08/13-21:14:26.572 5 Delete type=0 #749
+2025/08/13-21:14:33.568 5 Level-0 table #755: started
+2025/08/13-21:14:33.574 5 Level-0 table #755: 35954 bytes OK
+2025/08/13-21:14:33.578 5 Delete type=0 #752

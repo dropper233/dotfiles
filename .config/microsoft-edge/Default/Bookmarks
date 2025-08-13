@@ -1,0 +1,92 @@
+{
+   "checksum": "71d1527025cd16a0129aea6b15659be6",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13387123606071545",
+            "date_last_used": "13399564406554162",
+            "guid": "cf306a65-8270-4602-bd89-e4dc5b3145d0",
+            "id": "6",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "bilibili",
+            "show_icon": false,
+            "source": "user_add",
+            "type": "url",
+            "url": "https://www.bilibili.com/",
+            "visit_count": 16
+         }, {
+            "date_added": "13390581308632930",
+            "date_last_used": "13399220427728786",
+            "guid": "04db04db-417d-4031-934a-36b9b872959d",
+            "id": "9",
+            "name": "github",
+            "show_icon": false,
+            "source": "unknown",
+            "type": "url",
+            "url": "https://bgithub.xyz/",
+            "visit_count": 1
+         }, {
+            "date_added": "13399212861230412",
+            "date_last_used": "13399564635580183",
+            "guid": "c402c68c-1c7a-42b2-b425-78dac34ff3b6",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "v2rayA",
+            "show_icon": false,
+            "source": "user_add",
+            "type": "url",
+            "url": "http://127.0.0.1:2017/",
+            "visit_count": 5
+         }, {
+            "date_added": "13399478942857064",
+            "date_last_used": "0",
+            "guid": "fc62ba21-172a-4cfe-a02c-766f2ab55c66",
+            "id": "16",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "GitHub 文件加速代理 - 快速访问 GitHub 文件",
+            "show_icon": false,
+            "source": "user_add",
+            "type": "url",
+            "url": "https://gh-proxy.com/",
+            "visit_count": 1
+         } ],
+         "date_added": "13387123370202809",
+         "date_last_used": "0",
+         "date_modified": "13399478942857064",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "收藏夹栏",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13387123370202814",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "其他收藏夹",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13387123370202816",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "移动收藏夹",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}
